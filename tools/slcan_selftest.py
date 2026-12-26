@@ -19,7 +19,7 @@ import time
 import serial
 import serial.tools.list_ports
 
-VID, PID = 0xAD50, 0x60C4
+VID, PID = 0x16D0, 0x117E
 FRAME_CHARS = b"tTrRdDbB"
 
 
