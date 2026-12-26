@@ -8,7 +8,7 @@ Verifies that '?' reports MODE=SILENT (and RO=1 for the READONLY build) and
 that transmit commands are refused.
 
 Usage:  python3 slcan_selftest.py [/dev/cu.usbmodemXXXX] [--normal-build]
-        (port is auto-detected by USB ID ad50:60c4 if omitted)
+        (port is auto-detected by USB ID 16d0:117e if omitted)
 
 Requires: pip install pyserial
 BENCH USE ONLY - do not run this connected to a vehicle.
